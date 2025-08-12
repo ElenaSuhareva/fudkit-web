@@ -1,0 +1,45 @@
+/* 
+
+COLORS
+
+blue-1000: #040439
+blue-600: #1A63FF
+blue-300: #98B9F7
+blue-100: #DAE7FF
+slate: #4F4F6D
+red: #E31E24
+
+ */
+
+.demo-form.card {
+	background-color: var(--blue-1000);
+	background-image: url(../assets/images/icons/blob-semi-transparent.svg);
+	background-repeat: no-repeat;
+	background-position: top;
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+
+	padding-top: 36px;
+}
+
+.demo-form.card .title {
+	color: var(--red);
+	text-align: center;
+}
+
+.demo-form.card .body {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.demo-form.card button {
+	width: 100%;
+}
+.demo-form.card button h4 {
+	font-size: 16px;
+}

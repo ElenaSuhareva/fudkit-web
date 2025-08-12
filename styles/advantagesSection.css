@@ -1,0 +1,142 @@
+/* 
+
+COLORS
+
+blue-1000: #040439
+blue-600: #1A63FF
+blue-300: #98B9F7
+blue-100: #DAE7FF
+slate: #4F4F6D
+red: #E31E24
+
+ */
+
+.advantages-section {
+	padding-bottom: 0;
+}
+
+.advantages-section .cards {
+	display: flex;
+	flex-direction: column;
+}
+
+.advantages-section .cards-row {
+	display: flex;
+	flex-direction: column;
+	margin-top: -40px;
+}
+
+.advantages-section .card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-top: -40px;
+	transition: none;
+	overflow: hidden;
+}
+
+.advantages-section .cards-row:first-child,
+.advantages-section .card:first-child {
+	margin-top: 0;
+}
+
+.advantages-section .card:last-child {
+	padding-bottom: 0;
+}
+
+.advantages-section .card:nth-child(even) {
+	background-color: var(--blue-1000);
+}
+
+.advantages-section .card:nth-child(odd) {
+	background-color: var(--blue-100);
+}
+
+.advantages-section .card .image {
+	max-width: calc(100% - 30px);
+}
+
+.advantages-section .card:nth-child(even) .image {
+	box-shadow: 0px -20px 100px 0px rgba(26, 99, 255, 0.4);
+}
+
+.advantages-section .card .text {
+	display: flex;
+	flex-direction: column;
+	gap: inherit;
+}
+
+.advantages-section .card .text .title-container {
+	display: flex;
+	align-items: flex-start;
+	gap: 6px;
+}
+
+.advantages-section .card .text .title-container .icon {
+	line-height: 1.1;
+}
+
+.advantages-section .card:nth-child(even) .text .title-container .icon {
+	content: url('../assets/images/icons/star.svg');
+}
+
+.advantages-section .card:nth-child(odd) .text .title-container .icon {
+	content: url('../assets/images/icons/star-red.svg');
+}
+
+.advantages-section .card:nth-child(even) .text .title-container .title {
+	color: white;
+}
+
+.advantages-section .card:nth-child(odd) .text .title-container .title {
+	color: var(--red);
+}
+
+.advantages-section .card:nth-child(even) .text .description {
+	color: white;
+}
+
+.advantages-section .card:nth-child(odd) .text .description {
+	color: var(--blue-1000);
+}
+
+@media (min-width: 768px) {
+	.advantages-section .cards {
+		gap: 18px;
+	}
+
+	.advantages-section .cards-row {
+		flex-direction: row;
+		gap: 18px;
+	}
+
+	.advantages-section .cards-row.reversed {
+		flex-direction: row-reverse;
+	}
+
+	.advantages-section .cards-row,
+	.advantages-section .card {
+		margin-top: unset;
+		padding-bottom: 0;
+	}
+
+	.advantages-section .cards-row:first-child,
+	.advantages-section .card:first-child {
+		margin-top: unset;
+	}
+
+	.advantages-section .card:nth-child(even) {
+		width: 40%;
+	}
+
+	.advantages-section .card:nth-child(odd) {
+		width: 60%;
+	}
+
+	.advantages-section .card:nth-child(odd) .image {
+		margin-left: auto;
+		margin-right: 16px;
+	}
+}

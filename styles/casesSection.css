@@ -1,0 +1,72 @@
+/* 
+
+COLORS
+
+blue-1000: #040439
+blue-600: #1A63FF
+blue-300: #98B9F7
+blue-100: #DAE7FF
+slate: #4F4F6D
+red: #E31E24
+
+ */
+
+.cases-section {
+	gap: unset;
+}
+
+.cases-section .card {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.cases-section .slider-container {
+	width: 240px;
+	overflow: hidden;
+	padding: 30px 40px;
+}
+
+.cases-section .slide {
+	width: 240px;
+	display: flex;
+	will-change: margin;
+	transition: margin 200ms ease-in-out;
+}
+
+.cases-section .slide.active {
+	margin: 0px 60px;
+}
+
+.cases-section .card .title {
+	color: var(--blue-1000);
+}
+
+.cases-section .card .description {
+	font-size: 16px;
+	color: var(--slate);
+}
+
+.cases-section .arrow-button {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+
+	opacity: 1;
+	pointer-events: all;
+
+	transition: opacity 200ms ease-in-out;
+}
+
+.cases-section .arrow-button.invisible {
+	opacity: 0;
+	pointer-events: none;
+}
+
+.cases-section .arrow-button.left {
+	left: 8px;
+}
+
+.cases-section .arrow-button.right {
+	right: 8px;
+}

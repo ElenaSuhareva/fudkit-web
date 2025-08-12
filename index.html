@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link rel="icon" href="./assets/images/icons/favicon.png" />
+
+		<link rel="stylesheet" href="./styles/main.css" />
+		<link rel="stylesheet" href="./styles/header.css" />
+		<link rel="stylesheet" href="./styles/navigation.css" />
+		<link rel="stylesheet" href="./styles/inputs.css" />
+		<link rel="stylesheet" href="./styles/buttons.css" />
+		<link rel="stylesheet" href="./styles/icons.css" />
+		<link rel="stylesheet" href="./styles/card.css" />
+		<link rel="stylesheet" href="./styles/section.css" />
+		<link rel="stylesheet" href="./styles/demoForm.css" />
+		<link rel="stylesheet" href="./styles/footer.css" />
+		<link rel="stylesheet" href="./styles/slider.css" />
+		<link rel="stylesheet" href="./styles/modal.css" />
+
+		<link rel="stylesheet" href="./styles/firstScreen.css" />
+		<link rel="stylesheet" href="./styles/businessSolutionSection.css" />
+		<link rel="stylesheet" href="./styles/functionalSection.css" />
+		<link rel="stylesheet" href="./styles/advantagesSection.css" />
+		<link rel="stylesheet" href="./styles/casesSection.css" />
+		<link rel="stylesheet" href="./styles/faqSection.css" />
+		<link rel="stylesheet" href="./styles/connectFudkitSection.css" />
+
+		<title>FudKit</title>
+	</head>
+	<body>
+		<!-- #region HEADER -->
+
+		<header>
+			<img src="./assets/images/logo.png" />
+			<button id="header_burger_button" class="burger-icon">
+				<img src="./assets/images/icons/burger.svg" class="burger-default" />
+				<img src="./assets/images/icons/burger-active.svg" class="burger-active" />
+			</button>
+		</header>
+
+		<!-- #endregion HEADER -->
+
+		<!-- #region NAVIGATION -->
+
+		<nav id="navigation_mobile" class="navigation mobile">
+			<a class="link" href="#business_solution">Решение для бизнеса</a>
+			<a class="link" href="#functional">Функционал</a>
+			<a class="link" href="#advantages">Преимущества</a>
+			<a class="link" href="#cases">Кейсы</a>
+			<a class="link" href="#faq">FAQ</a>
+			<a class="link" href="tel:+79015076310">+7 (901) 507 63 10</a>
+			<a class="link filled small" href="#connect_fudkit">Подключить</a>
+		</nav>
+
+		<!-- #endregion -->
+
+		<!-- #region FIRST SCREEN -->
+
+		<section class="wrapper first-screen">
+			<div class="slider-wrapper">
+				<div id="slider" class="slider-container">
+					<div id="slides" class="slides">
+						<div class="slide">
+							<img src="./assets/images/first-screen-slider-1.png" class="image" />
+							<h1 class="text">Порядок на кухне</h1>
+							<h3 class="text description">IT-система для кафе быстрого питания и доставки</h3>
+						</div>
+						<div class="slide">
+							<img src="./assets/images/first-screen-slider-2.png" class="image" />
+							<h1 class="text">Контроль в доставке.</h1>
+							<h3 class="text description">IT-система для кафе быстрого питания и доставки</h3>
+						</div>
+						<div class="slide">
+							<img src="./assets/images/first-screen-slider-3.png" class="image" />
+							<h1 class="text">Уверенность в бизнесе.</h1>
+							<h3 class="text description">IT-система для кафе быстрого питания и доставки</h3>
+						</div>
+					</div>
+				</div>
+				<button id="prev_slide_button" class="arrow-button left">
+					<img class="arrow left white hover-red" />
+				</button>
+				<button id="next_slide_button" class="arrow-button right">
+					<img class="arrow right white hover-red" />
+				</button>
+			</div>
+			<button type="button" id="demo_access_button" class="filled red">Получить демо-доступ</button>
+			<div id="pagination" class="pagination">
+				<button class="dot active"></button>
+				<button class="dot"></button>
+				<button class="dot"></button>
+			</div>
+		</section>
+
+		<!-- #endregion FIRST SCREEN -->
+
+		<!-- #region BUSINESS SOLUTION -->
+
+		<section id="business_solution" class="wrapper section business-solution">
+			<div class="header">
+				<h3 class="title">Решение для бизнеса</h3>
+				<h4 class="description">Управляйте сетью кафе, доставкой и производством одним сервисом</h4>
+			</div>
+			<div class="cards">
+				<div class="card with-hover">
+					<img class="image" src="./assets/images/order-automation.png" />
+					<div class="text">
+						<h3 class="title">Автоматизация заказов</h3>
+						<h4 class="description">
+							Интеграция с основными агрегаторами, интеллектуальное распределение заказов по ролям и зонам
+							доставки для максимальной эффективности.
+						</h4>
+					</div>
+				</div>
+				<div class="card with-hover">
+					<img class="image" src="./assets/images/inventory-and-cost-control.png" />
+					<div class="text">
+						<h3 class="title">Контроль запасов и себестоимости</h3>
+						<h4 class="description">
+							Стоп-листы, инвентаризация и учет остатков в режиме реального времени — снижайте потери и
+							оптимизируйте закупки.
+						</h4>
+					</div>
+				</div>
+				<div class="card with-hover">
+					<img class="image" src="./assets/images/it-ecosystem.png" />
+					<div class="text">
+						<h3 class="title">Единая IT-экосистема</h3>
+						<h4 class="description">
+							От кассы до кухни и доставки — все процессы под вашим контролем в едином интерфейсе без
+							лишних переключений.
+						</h4>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- #endregion -->
+
+		<!-- #region FUNCTIONAL -->
+
+		<section id="functional" class="wrapper section functional-section">
+			<div class="header">
+				<h3 class="title">Функционал</h3>
+				<h4 class="description">Сайт + приложение + управление — всё включено по единой цене</h4>
+			</div>
+			<div class="cards">
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/orders.svg" />
+						<h4 class="title">Заказы</h4>
+					</div>
+					<h6 class="description">
+						Обработка онлайн и офлайн заказов в едином удобном интерфейсе с возможностью отслеживания
+						статусов.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/kitchen-tracking.svg" />
+						<h4 class="title">Трекер кухни</h4>
+					</div>
+					<h6 class="description">
+						Мониторинг производственных процессов в реальном времени для своевременной подготовки и
+						отправки.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/crm-and-cassa.svg" />
+						<h4 class="title">CRM и касса</h4>
+					</div>
+					<h6 class="description">
+						Полный контроль клиентов, продаж и возвратов через интуитивно понятную панель управления.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/analytics.svg" />
+						<h4 class="title">Аналитика</h4>
+					</div>
+					<h6 class="description">
+						Подробные отчёты и прогнозы для оптимизации бизнеса и принятия взвешенных решений.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/marketing.svg" />
+						<h4 class="title">Маркетинг</h4>
+					</div>
+					<h6 class="description">
+						Управляйте акциями, баннерами на сайте, в приложениях и ТВ-бордах — конструктор акций и
+						медиа-модули для привлечения и удержания клиентов.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/storage-and-accounting-raw-materials.svg" />
+						<h4 class="title">Склад и учёт сырья</h4>
+					</div>
+					<h6 class="description">
+						Полный учёт ингредиентов, полуфабрикатов и упаковки — приход, списания, перемещения, ревизии и
+						сводки по остаткам и расходам.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/client-service.svg" />
+						<h4 class="title">Клиентский сервис</h4>
+					</div>
+					<h6 class="description">
+						Брендированное мобильное приложение и сайт, система лояльности и мобильное приложение для
+						курьеров — всё для удобства клиентов и доставки.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/organizational-structure.svg" />
+						<h4 class="title">Организационная структура</h4>
+					</div>
+					<h6 class="description">
+						Гибкая многоуровневая учётная структура — торговые точки, зоны, центры, колл-центр и службы
+						доставки под единым интерфейсом.
+					</h6>
+				</div>
+				<div class="card liquid-glass">
+					<div class="image-container">
+						<img class="image" src="./assets/images/menu-management.svg" />
+						<h4 class="title">Управление меню</h4>
+					</div>
+					<h6 class="description">
+						Настройка меню: продукты, сеты, комбо, периоды продаж, источники заказов, порядок отображения и
+						ТВ-борды.
+					</h6>
+				</div>
+			</div>
+			<button type="button" id="demo_access_button" class="filled red"><h4>Получить демо-доступ</h4></button>
+		</section>
+
+		<!-- #endregion  -->
+
+		<!-- #region ADVANTAGES -->
+
+		<section id="advantages" class="wrapper section advantages-section">
+			<div class="header">
+				<h3 class="title">Преимущества</h3>
+			</div>
+			<div class="cards">
+				<div class="cards-row">
+					<div class="card">
+						<div class="text">
+							<div class="title-container">
+								<img class="icon" />
+								<h4 class="title">Комплексность</h4>
+							</div>
+							<h6 class="description">
+								Все необходимые модули — касса, кухня, доставка, аналитика — в одном решении без
+								дополнительных интеграций.
+							</h6>
+						</div>
+						<img class="image" src="./assets/images/сomplexity.png" />
+					</div>
+					<div class="card">
+						<div class="text">
+							<div class="title-container">
+								<img class="icon" />
+								<h4 class="title">Гибкость</h4>
+							</div>
+							<h6 class="description">
+								Адаптация под специфику вашего бизнеса — от небольших кафе до крупных сетей и франшиз.
+							</h6>
+						</div>
+						<img class="image" src="./assets/images/flexibility.png" />
+					</div>
+				</div>
+				<div class="cards-row reversed">
+					<div class="card">
+						<div class="text">
+							<div class="title-container">
+								<img class="icon" />
+								<h4 class="title">Стандартизация</h4>
+							</div>
+							<h6 class="description">
+								Соблюдение техкарт, чек-листов и оптимальных бизнес процессов для стабильного качества и
+								скорости.
+							</h6>
+						</div>
+						<img class="image" src="./assets/images/standardization.png" />
+					</div>
+					<div class="card">
+						<div class="text">
+							<div class="title-container">
+								<img class="icon" />
+								<h4 class="title">Масштабируемость</h4>
+							</div>
+							<h6 class="description">
+								Адаптация под специфику вашего бизнеса — от небольших кафе до крупных сетей и франшиз.
+							</h6>
+						</div>
+						<img class="image" src="./assets/images/scalability.png" />
+					</div>
+				</div>
+				<div class="cards-row">
+					<div class="card">
+						<div class="text">
+							<div class="title-container">
+								<img class="icon" />
+								<h4 class="title">Управление персоналом</h4>
+							</div>
+							<h6 class="description">
+								Планирование смен, расчёт заработной платы, премий и удержаний — вся кадровая статистика
+								в одном интерфейсе.
+							</h6>
+						</div>
+						<img class="image" src="./assets/images/personnel-management.png" />
+					</div>
+					<div class="card">
+						<div class="text">
+							<div class="title-container">
+								<img class="icon" />
+								<h4 class="title">Прозрачное ценообразование</h4>
+							</div>
+							<h6 class="description">Фиксированная цена без скрытых платежей и неожиданных доплат.</h6>
+						</div>
+						<img class="image" src="./assets/images/transparent-pricing.png" />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- #endregion -->
+
+		<!-- #region CASES -->
+
+		<section id="cases" class="section cases-section">
+			<div class="wrapper">
+				<div class="header">
+					<h3 class="title">Кейсы</h3>
+					<h4 class="description">Экспертиза в общепите более 11 лет</h4>
+				</div>
+			</div>
+			<div class="slider-wrapper">
+				<div id="slider" class="slider-container">
+					<div id="slides" class="slides">
+						<div class="slide">
+							<div class="card">
+								<h4 class="title">Сеть «Быстро&Вкусно»</h4>
+								<h4 class="description">
+									Внедрили трекер заказов, CRM и отчёты. Доставка быстрее на 30%.
+								</h4>
+							</div>
+						</div>
+						<div class="slide">
+							<div class="card">
+								<h4 class="title">Dark Kitchen «Лаваш&Co»</h4>
+								<h4 class="description">Автоматизация кухни + агрегаторы. Оборот +18% за 3 месяца.</h4>
+							</div>
+						</div>
+						<div class="slide">
+							<div class="card">
+								<h4 class="title">Кафе «Пышка»</h4>
+								<h4 class="description">Интеграция с кассой и складом. Сокращены списания на 40%.</h4>
+							</div>
+						</div>
+						<div class="slide">
+							<div class="card">
+								<h4 class="title">Франшиза «Хочу Бургер»</h4>
+								<h4 class="description">
+									Централизованное управление 12 точками. Рост удовлетворённости клиентов.
+								</h4>
+							</div>
+						</div>
+						<div class="slide">
+							<div class="card">
+								<h4 class="title">Служба доставки «Тепло и Вкусно»</h4>
+								<h4 class="description">
+									Автоматизирован трекинг заказов и маршрутизация — минус 20% ошибок.
+								</h4>
+							</div>
+						</div>
+					</div>
+				</div>
+				<button id="prev_slide_button" class="arrow-button left">
+					<img class="arrow left blue hover-red" />
+				</button>
+				<button id="next_slide_button" class="arrow-button right">
+					<img class="arrow right blue hover-red" />
+				</button>
+			</div>
+		</section>
+
+		<!-- #endregion -->
+
+		<!-- #region FAQ -->
+
+		<section id="faq" class="wrapper section faq-section">
+			<div class="header">
+				<h3 class="title">Часто задаваемые вопросы</h3>
+			</div>
+			<div class="cards">
+				<button type="button" class="card liquid-glass with-hover collapsible">
+					<div class="text">
+						<h4 class="title">Подходит ли Fudkit для франшиз?</h4>
+						<img class="arrow down red hover-white" />
+					</div>
+					<h5 class="collapsible-content title">
+						— Да, система разработана с учетом требований франчайзи и поддерживает централизованное
+						управление.
+					</h5>
+				</button>
+				<button type="button" class="card liquid-glass with-hover collapsible">
+					<div class="text">
+						<h4 class="title">Как подключить систему?</h4>
+						<img class="arrow down red hover-white" />
+					</div>
+					<h5 class="collapsible-content title">
+						— Заполните форму на сайте, и наш менеджер свяжется с вами для демонстрации и настройки.
+					</h5>
+				</button>
+				<button type="button" class="card liquid-glass with-hover collapsible">
+					<div class="text">
+						<h4 class="title">Что входит в цену?</h4>
+						<img class="arrow down red hover-white" />
+					</div>
+					<h5 class="collapsible-content title">
+						— Полный пакет модулей: касса, трекер кухни, CRM, аналитика, поддержка и обновления.
+					</h5>
+				</button>
+				<button type="button" class="card liquid-glass with-hover collapsible">
+					<div class="text">
+						<h4 class="title">Какое оборудование нужно?</h4>
+						<img class="arrow down red hover-white" />
+					</div>
+					<h5 class="collapsible-content title">
+						— Поддерживаются стандартные POS-терминалы, планшеты и принтеры, список предоставим при
+						консультации.
+					</h5>
+				</button>
+				<button type="button" class="card liquid-glass with-hover collapsible">
+					<div class="text">
+						<h4 class="title">Есть ли техническая поддержка?</h4>
+						<img class="arrow down red hover-white" />
+					</div>
+					<h5 class="collapsible-content title">— Да, есть поддержка для наших клиентов по всем вопросам.</h5>
+				</button>
+			</div>
+		</section>
+
+		<!-- #endregion -->
+
+		<!-- #region CONNECT FUDKIT -->
+
+		<section id="connect_fudkit" class="wrapper section connect-fudkit-section">
+			<div class="header">
+				<h3 class="title">Подключить Fudkit</h3>
+			</div>
+			<div class="cards">
+				<div class="card">
+					<div class="text">
+						<div class="title-container">
+							<img class="icon" />
+							<h4 class="title">Сколько стоит система?</h4>
+						</div>
+						<ul class="list">
+							<li>
+								<h5 class="description">7 000 ₽ / мес — за одну торговую точку, всё включено</h5>
+							</li>
+							<li><h5 class="description">Первые 3 месяца — бесплатно</h5></li>
+							<li><h5 class="description">Подключение и поддержка включены в стоимость</h5></li>
+						</ul>
+					</div>
+				</div>
+				<div class="card">
+					<div class="text">
+						<div class="title-container">
+							<img class="icon" />
+							<h4 class="title">Прозрачное ценообразование</h4>
+						</div>
+						<h5 class="description">
+							Система под ключ: касса, кухня, доставка, CRM, аналитика и склад — всё в одной платформе.
+							Настройка под ваш формат и сопровождение на всех этапах.
+						</h5>
+					</div>
+					<div class="glow"></div>
+				</div>
+			</div>
+			<button type="button" id="demo_access_button" class="filled red"><h4>Получить демо-доступ</h4></button>
+		</section>
+
+		<!-- #endregion -->
+
+		<!-- #region FOOTER -->
+
+		<footer class="wrapper footer">
+			<div class="container">
+				<div class="merged">
+					<img src="./assets/images/logo.png" />
+				</div>
+				<div class="social-networks-container">
+					<a class="social-network-icon" href="https://t.me/ashibanov" target="_blank">
+						<img class="telegram white with-blue-hover" />
+					</a>
+					<!-- <a class="social-network-icon" href="https://vk.com/virtuumlab" target="_blank">
+						<img class="vk white" />
+					</a> -->
+					<a class="social-network-with-text" href="mailto:sales@virtuumlab.ru">
+						<img class="email white with-blue-hover" />
+						sales@virtuumlab.ru
+					</a>
+				</div>
+			</div>
+			<div class="container">
+				<h4 class="title">Fudkit - комплексная система автоматизации</h4>
+			</div>
+		</footer>
+
+		<!-- #endregion -->
+
+		<!-- #region MODALS -->
+
+		<dialog id="demo_access_modal" class="modal">
+			<button type="button" id="close_button" class="close-button">
+				<img class="close blue" />
+			</button>
+			<form class="demo-form card">
+				<img src="./assets/images/demo-form.png" />
+				<h4 class="title">Готовы начать? Запишитесь на демо и получите доступ!</h4>
+				<div class="body">
+					<input id="client_name" type="text" placeholder="Имя" class="input" />
+					<input id="client_phone" type="text" placeholder="Телефон" class="input" />
+					<input id="client_company_name" type="text" placeholder="Название заведения" class="input" />
+				</div>
+				<button type="submit" class="filled red"><h4>Получить демо-доступ</h4></button>
+			</form>
+		</dialog>
+
+		<!-- #endregion -->
+
+		<div id="backdrop" class="backdrop"></div>
+		<div id="backdrop_over_all" class="backdrop over-all"></div>
+
+		<script src="./js/header.js"></script>
+		<script src="./js/slider.js"></script>
+		<script src="./js/collapse.js"></script>
+		<script src="./js/phoneMask.js"></script>
+		<script src="./js/modal.js"></script>
+	</body>
+</html>

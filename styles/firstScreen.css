@@ -1,0 +1,85 @@
+/* 
+
+COLORS
+
+blue-1000: #040439
+blue-600: #1A63FF
+blue-300: #98B9F7
+blue-100: #DAE7FF
+slate: #4F4F6D
+red: #E31E24
+
+ */
+
+.first-screen {
+	background-color: var(--blue-1000);
+	background-image: url(../assets/images/icons/blob.svg);
+	background-position: top;
+	background-repeat: no-repeat;
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 30px;
+
+	padding-top: 140px;
+	padding-bottom: 65px;
+
+	overflow: hidden;
+}
+
+.first-screen .arrow-button {
+	position: absolute;
+	top: 105px;
+}
+
+.first-screen .arrow-button.left {
+	left: 0;
+}
+
+.first-screen .arrow-button.right {
+	right: 0;
+}
+
+.first-screen .slide {
+	width: 300px;
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+
+	gap: 30px;
+}
+
+.first-screen .image {
+	width: calc(100% - 80px);
+}
+
+.first-screen .text {
+	text-align: center;
+}
+
+.first-screen .text.description {
+	font-family: Stapel Light;
+}
+
+.first-screen .filled {
+	width: fit-content;
+}
+
+.first-screen .pagination {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.first-screen .pagination .dot {
+	width: 10px;
+	height: 10px;
+	background-color: var(--slate);
+	border-radius: 50%;
+}
+
+.first-screen .pagination .dot.active {
+	background-color: var(--blue-600);
+}

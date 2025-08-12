@@ -1,0 +1,42 @@
+/* 
+
+COLORS
+
+blue-1000: #040439
+blue-600: #1A63FF
+blue-300: #98B9F7
+blue-100: #DAE7FF
+slate: #4F4F6D
+red: #E31E24
+
+ */
+
+.filled {
+	width: fit-content;
+
+	display: flex;
+	justify-content: center;
+
+	background-color: #ffffff;
+	color: #040439;
+
+	border-radius: 20px;
+	padding: 20px 30px;
+
+	transition: background-color 200ms ease-in-out;
+}
+
+.filled:hover {
+	background-color: var(--blue-600);
+	color: white;
+}
+
+.filled.red {
+	color: white;
+	background-color: var(--red);
+}
+
+.filled.small {
+	border-radius: 10px;
+	padding: 10px 30px;
+}

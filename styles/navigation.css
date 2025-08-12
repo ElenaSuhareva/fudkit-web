@@ -1,0 +1,53 @@
+/* 
+
+COLORS
+
+blue-1000: #040439
+blue-600: #1A63FF
+blue-300: #98B9F7
+blue-100: #DAE7FF
+slate: #4F4F6D
+red: #E31E24 
+
+ */
+
+.navigation.mobile {
+	position: absolute;
+	top: 95px;
+	right: 16px;
+
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+
+	background-color: var(--blue-1000);
+
+	border-radius: 10px;
+	padding: 20px;
+
+	opacity: 0;
+	pointer-events: none;
+	z-index: 1200;
+
+	transition: opacity 200ms ease-in-out;
+}
+
+.navigation.mobile.open {
+	opacity: 1;
+	pointer-events: all;
+}
+
+.navigation.mobile .link {
+	font-family: Stapel Medium;
+	font-size: 16px;
+}
+
+.navigation.mobile .link.active {
+	color: var(--red);
+}
+
+.navigation.mobile .filled {
+	width: unset;
+	font-family: Stapel Medium;
+	font-size: 16px;
+}
